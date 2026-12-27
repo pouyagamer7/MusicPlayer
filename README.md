@@ -2,26 +2,56 @@
 
 ### Feel your music. Experience its aura.
 
-MusicPlayer is a modern Android music player that combines an immersive Liquid Glass interface with powerful local music management, personalization, and intelligent listening experiences.
+MusicPlayer is a free, independent Android music player that
+combines an immersive Liquid Glass interface with intelligent
+music organization, personalization and private offline listening.
 
-Designed for people who want more than an ordinary music player.
+**Current release: v1.9 — Aura Evolution**  
+**Engine: Aura Intelligence 3.0**
 
-## ✨ Features
+[Download the latest release](https://github.com/pouyagamer7/MusicPlayer/releases/latest)
 
-- **Liquid Glass UI** — Translucent surfaces, smooth animations, glowing controls and customizable themes.
-- **Aura Journey** — Experience your music through immersive artwork-inspired colors and animations.
-- **Aura Intelligence** — Organize your music using mood and genre suggestions, smart mixes and manual classifications.
-- **Liquid Tide** — A uniquely designed, flowing playback progress bar.
-- **Offline playback** — Enjoy your local music without an internet connection.
-- **Background playback** — Continue listening while using other apps or locking your phone.
-- **Personal playlists** — Create, customize, reorder and manage your music collections.
-- **Synced lyrics** — Follow lyrics directly from the music player.
-- **Track editing** — Customize track information and playback ranges without modifying original audio files.
-- **Liquid Import** — Animated progress feedback when importing large music libraries.
-- **Ruby Glass** — A beautiful update indicator that notifies you when a compatible new release is available.
-- **Automatic library recovery** — Local metadata backups help protect your saved collections.
+## ✨ The Aura Experience
 
-## 🎨 Make it yours
+- **Aura Intelligence 3.0** — Personalized recommendations,
+  mood suggestions, acoustic analysis and adaptive shuffle.
+- **Aura Journey** — Immersive artwork-inspired colors
+  and animated listening experiences.
+- **Aura Personal** — Discover personalized mixes based
+  on your listening habits.
+- **Aura Memory** — Explore your favorites, listening
+  history and most-played tracks.
+- **Aura AI Lyrics (Beta)** — Generate estimated synchronized
+  lyrics from local music using an optional offline Whisper model.
+- **Aura Transfer** — Selectively transfer your music, playlists,
+  lyrics, artwork, listening history and customization between
+  compatible devices over local Wi-Fi.
+- **Aura Guide** — Helpful explanations of app features.
+
+## 🎵 Music & Playback
+
+- Offline local music playback
+- Background playback and lock-screen controls
+- Custom playlists with drag-and-drop organization
+- Synchronized and AI-generated lyrics
+- Live lyrics beneath album artwork
+- Track editing and playback trimming
+- Adaptive shuffle and smart mixes
+- Automatic library metadata recovery
+
+## 💎 Liquid Glass Design
+
+- Translucent surfaces and glowing controls
+- Liquid Tide animated playback progress
+- Liquid Dock expandable and hideable mini player
+- Animated software updates and Aura Intelligence core
+- Ruby Glass update notifications
+- Animated music imports and AI lyrics generation
+
+## 🎨 Make It Yours
+
+Customize your Home screen by rearranging, hiding
+or restoring individual sections.
 
 Choose from eight distinctive themes:
 
@@ -34,31 +64,52 @@ Choose from eight distinctive themes:
 - Solar Gold
 - Cobalt Frost
 
-## 🚀 In development
+## 🔒 Privacy & Independence
 
-MusicPlayer continues to evolve. Future planned features include:
+MusicPlayer's core local playback features require
+no account or subscription.
+
+AI lyrics processing takes place on your device after
+the optional model download. Aura Transfer uses local
+device-to-device communication rather than cloud storage.
+
+Optional online features require an internet connection.
+
+## 🚀 Looking Ahead — Version 2.0
+
+### A New Era
+
+Planned features include:
 
 - YouTube account connection and playlist synchronization
 - Spotify account connection and library synchronization
-- Ambient music recognition
-- Equalizer and advanced audio effects
+- Advanced audio engine
+- Equalizer and audio effects
 - Spatial audio and head tracking
-- Manual library backup and restore
+- Further Aura Intelligence and AI lyrics improvements
 
 These features are not yet available.
 
 ## 📥 Download
 
-[Download the latest Android release](https://github.com/pouyagamer7/MusicPlayer/releases/latest)
+[Download MusicPlayer for Android](https://github.com/pouyagamer7/MusicPlayer/releases/latest)
 
-Existing users can check for updates directly inside the app's settings.
+Existing users can check for updates directly inside
+the application's settings.
 
 ## 🛠️ Development
 
-Built with C# and .NET MAUI using Visual Studio, with a focus on Android, visual design, personalization and a smooth listening experience.
+Independently developed using C#, .NET MAUI and Visual Studio.
 
-## ❤️ Support the project
+MusicPlayer includes third-party open-source components
+under their respective licenses. The application's source
+code is not distributed in this repository.
+
+## ❤️ Support the Project
 
 MusicPlayer is an independent project under active development.
 
-If you enjoy the application, consider leaving a star on GitHub. Your feedback and support help shape its future.
+If you enjoy the experience, consider leaving a star on GitHub.
+Your feedback helps shape its future.
+
+**Your music. Your space. Your aura.**
