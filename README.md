@@ -81,8 +81,6 @@ Optional online features require an internet connection.
 
 Planned features include:
 
-- YouTube account connection and playlist synchronization
-- Spotify account connection and library synchronization
 - Advanced audio engine
 - Equalizer and audio effects
 - Spatial audio and head tracking
